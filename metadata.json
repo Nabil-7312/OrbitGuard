@@ -1,0 +1,6 @@
+{
+  "name": "OrbitGuard AI",
+  "description": "Explainable satellite conjunction monitoring, SGP4 orbital screening, historical analysis, and operator-approved alert assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
